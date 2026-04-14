@@ -1,0 +1,10 @@
+#arthamatic opperators
+a = int(input("a : "))
+b = int(input("b : "))
+print("addition is :",a+b)
+print("substitution is :",a-b)
+print("multiplucation is :",a*b)
+print("remainder is :",a%b)
+print("quotient is :",a/b)
+print("floor division is :",a//b)
+print(f"{a}exponent of {b}  is :",a**b)
